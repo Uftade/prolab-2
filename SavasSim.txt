@@ -1,0 +1,61 @@
+
+Oyuncu Kartı: Firkateyn4 (Dayanıklılık: 25, Vuruş: 10)
+Bilgisayar Kartı: Firkateyn2 (Dayanıklılık: 25, Vuruş: 10)
+ oyuncu kart seviye puani:0
+ bilgisayar kart seviye puani:0
+Oyuncu Kartı: Firkateyn3 (Dayanıklılık: 25, Vuruş: 10)
+Bilgisayar Kartı: Firkateyn1 (Dayanıklılık: 25, Vuruş: 10)
+ oyuncu kart seviye puani:0
+ bilgisayar kart seviye puani:0
+Oyuncu Kartı: Obus2 (Dayanıklılık: 20, Vuruş: 10)
+Bilgisayar Kartı: Obus1 (Dayanıklılık: 20, Vuruş: 10)
+ oyuncu kart seviye puani:0
+ bilgisayar kart seviye puani:0
+Oyuncu Kartı: Firkateyn2 (Dayanıklılık: 25, Vuruş: 10)
+Bilgisayar Kartı: Ucak1 (Dayanıklılık: 20, Vuruş: 10)
+ oyuncu kart seviye puani:0
+ bilgisayar kart seviye puani:0
+Oyuncu Kartı: Firkateyn1 (Dayanıklılık: 25, Vuruş: 10)
+Bilgisayar Kartı: Obus2 (Dayanıklılık: 20, Vuruş: 10)
+ oyuncu kart seviye puani:0
+ bilgisayar kart seviye puani:0
+Oyuncu Kartı: Obus1 (Dayanıklılık: 20, Vuruş: 10)
+Bilgisayar Kartı: Ucak3 (Dayanıklılık: 20, Vuruş: 10)
+ oyuncu kart seviye puani:0
+ bilgisayar kart seviye puani:0
+Bilgisayarın kartı kazandı: Ucak3
+----- Savaş Başladı! -----"
+
+Hamle: 1
+Sonuç:
+Oyuncu Kartı Kalan Dayanıklılık: 15
+Bilgisayar Kartı Kalan Dayanıklılık: 15
+Sonuç:
+Oyuncu Kartı Kalan Dayanıklılık: 15
+Bilgisayar Kartı Kalan Dayanıklılık: 15
+Sonuç:
+Oyuncu Kartı Kalan Dayanıklılık: 10
+Bilgisayar Kartı Kalan Dayanıklılık: 10
+
+Hamle: 2
+Sonuç:
+Oyuncu Kartı Kalan Dayanıklılık: 15
+Bilgisayar Kartı Kalan Dayanıklılık: 5
+Sonuç:
+Oyuncu Kartı Kalan Dayanıklılık: 10
+Bilgisayar Kartı Kalan Dayanıklılık: 10
+S
+Oyuncu Kartı: Firkateyn5 (Dayanıklılık: 25, Vuruş: 10)
+Bilgisayar Kartı: Ucak2 (Dayanıklılık: 20, Vuruş: 10)
+ oyuncu kart seviye puani:0
+ bilgisayar kart seviye puani:0
+Oyuncu Kartı: Ucak1 (Dayanıklılık: 20, Vuruş: 10)
+Bilgisayar Kartı: Obus3 (Dayanıklılık: 20, Vuruş: 10)
+ oyuncu kart seviye puani:0
+ bilgisayar kart seviye puani:0
+Oyuncunun kartı kazandı: Ucak1
+Oyuncu Kartı: Firkateyn4 (Dayanıklılık: 15, Vuruş: 10)
+Bilgisayar Kartı: Obus1 (Dayanıklılık: 10, Vuruş: 10)
+ oyuncu kart seviye puani:0
+ bilgisayar kart seviye puani:0
+İkiside öldü 10 ar puan aldılar.
